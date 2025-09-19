@@ -1,0 +1,10 @@
+.card {
+  display: flex;
+  width: 200px;
+  height: 200px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 900;
+  padding: 20px;
+  margin: 3px;
+}
